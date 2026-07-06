@@ -27,7 +27,7 @@ main section:hover {
   flex-grow: 2;
 }
 main section:nth-child(1) {
-  background-image: url(/1.jpg);
+  background-image: url(https://i.pinimg.com/originals/dc/d6/0a/dcd60a04a36be97e68550bc6915b9c97.png);
 }
 main section:nth-child(2) {
   background-image: url(/2.jpg);
