@@ -30,11 +30,11 @@ main section:nth-child(1) {
   background-image: url(/1.jpg);
 }
 main section:nth-child(2) {
-  background-image: url(/3.jpg);
+  background-image: url(/2.jpg);
   background-position: center;
 }
 main section:nth-child(3) {
-  background-image: url(/2.jpg);
+  background-image: url(/3.jpg);
   background-position: center;
 }
 main section:nth-child(4) {
